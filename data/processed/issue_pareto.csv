@@ -1,0 +1,92 @@
+issue_rank,issue,number_of_complaints,percentage,cumulative_complaints,cumulative_percentage
+1,Incorrect information on your report,4026055,49.24,4026055,49.24
+2,Improper use of your report,1808486,22.12,5834541,71.35
+3,Problem with a company's investigation into an existing problem,1334067,16.31,7168608,87.67
+4,Attempts to collect debt not owed,185853,2.27,7354461,89.94
+5,Written notification about debt,111867,1.37,7466328,91.31
+6,Managing an account,75157,0.92,7541485,92.23
+7,Took or threatened to take negative or legal action,59327,0.73,7600812,92.95
+8,Other transaction problem,56900,0.7,7657712,93.65
+9,False statements or representation,55373,0.68,7713085,94.32
+10,Problem with a purchase shown on your statement,34406,0.42,7747491,94.75
+11,Trouble during payment process,24423,0.3,7771914,95.04
+12,Problem with fraud alerts or security freezes,24035,0.29,7795949,95.34
+13,Unable to get your credit report or credit score,23466,0.29,7819415,95.62
+14,Dealing with your lender or servicer,22456,0.27,7841871,95.9
+15,Getting a credit card,20488,0.25,7862359,96.15
+16,Credit monitoring or identity theft protection services,20074,0.25,7882433,96.4
+17,Closing an account,17644,0.22,7900077,96.61
+18,Fraud or scam,17352,0.21,7917429,96.82
+19,Problem with a lender or other company charging your account,16016,0.2,7933445,97.02
+20,Communication tactics,15976,0.2,7949421,97.21
+21,Problem caused by your funds being low,15469,0.19,7964890,97.4
+22,"Other features, terms, or problems",15186,0.19,7980076,97.59
+23,Fees or interest,14179,0.17,7994255,97.76
+24,Opening an account,11783,0.14,8006038,97.91
+25,Problem when making payments,11410,0.14,8017448,98.05
+26,Struggling to pay mortgage,11122,0.14,8028570,98.18
+27,Closing your account,10497,0.13,8039067,98.31
+28,Managing the loan or lease,9838,0.12,8048905,98.43
+29,Repossession,9041,0.11,8057946,98.54
+30,Unauthorized transactions or other transaction problem,7418,0.09,8065364,98.63
+31,Struggling to repay your loan,6945,0.08,8072309,98.72
+32,Electronic communications,6514,0.08,8078823,98.8
+33,Trouble using the card,5998,0.07,8084821,98.87
+34,"Advertising and marketing, including promotional offers",5871,0.07,8090692,98.94
+35,Charged fees or interest you didn't expect,5578,0.07,8096270,99.01
+36,Trouble using your card,5335,0.07,8101605,99.08
+37,Applying for a mortgage or refinancing an existing mortgage,4751,0.06,8106356,99.13
+38,Problems at the end of the loan or lease,4617,0.06,8110973,99.19
+39,Getting a loan or lease,4572,0.06,8115545,99.25
+40,Trouble accessing funds in your mobile or digital wallet,4404,0.05,8119949,99.3
+41,Threatened to contact someone or share information improperly,4177,0.05,8124126,99.35
+42,Struggling to pay your loan,4071,0.05,8128197,99.4
+43,Money was not available when promised,4033,0.05,8132230,99.45
+44,Problem with a company's investigation into an existing issue,3759,0.05,8135989,99.5
+45,Confusing or missing disclosures,3678,0.04,8139667,99.54
+46,Closing on a mortgage,3478,0.04,8143145,99.58
+47,Problem with a purchase or transfer,3392,0.04,8146537,99.63
+48,Other service problem,2609,0.03,8149146,99.66
+49,"Managing, opening, or closing your mobile wallet account",2531,0.03,8151677,99.69
+50,Unexpected or other fees,2354,0.03,8154031,99.72
+51,Struggling to pay your bill,2065,0.03,8156096,99.74
+52,Didn't provide services promised,1876,0.02,8157972,99.77
+53,Problem with customer service,1852,0.02,8159824,99.79
+54,Problem getting a card or closing an account,1840,0.02,8161664,99.81
+55,Getting the loan,1807,0.02,8163471,99.83
+56,Problem with the payoff process at the end of the loan,1698,0.02,8165169,99.85
+57,Problem with additional add-on products or services,1566,0.02,8166735,99.87
+58,Confusing or misleading advertising or marketing,1358,0.02,8168093,99.89
+59,Charged upfront or unexpected fees,1131,0.01,8169224,99.9
+60,Identity theft protection or other monitoring services,969,0.01,8170193,99.91
+61,Getting a line of credit,825,0.01,8171018,99.92
+62,Getting a loan,809,0.01,8171827,99.93
+63,Unauthorized withdrawals or charges,723,0.01,8172550,99.94
+64,Wrong amount charged or received,641,0.01,8173191,99.95
+65,Received a loan you didn't apply for,447,0.01,8173638,99.96
+66,Lost or stolen money order,401,0.0,8174039,99.96
+67,Can't contact lender or servicer,331,0.0,8174370,99.97
+68,Can't stop withdrawals from your bank account,324,0.0,8174694,99.97
+69,Problem adding money,275,0.0,8174969,99.97
+70,Loan payment wasn't credited to your account,238,0.0,8175207,99.98
+71,Vehicle was repossessed or sold the vehicle,231,0.0,8175438,99.98
+72,Issues with repayment,217,0.0,8175655,99.98
+73,Money was taken from your bank account on the wrong day or for the wrong amount,205,0.0,8175860,99.98
+74,Advertising,169,0.0,8176029,99.99
+75,"Was approved for a loan, but didn't receive the money",169,0.0,8176198,99.99
+76,Issue with income share agreement,147,0.0,8176345,99.99
+77,Issue where my lender is my school,132,0.0,8176477,99.99
+78,Problems receiving the advance,117,0.0,8176594,99.99
+79,Unexpected fees,102,0.0,8176696,99.99
+80,Problem with cash advance,92,0.0,8176788,100.0
+81,"Overdraft, savings, or rewards features",83,0.0,8176871,100.0
+82,Vehicle was damaged or destroyed the vehicle,62,0.0,8176933,100.0
+83,Incorrect exchange rate,57,0.0,8176990,100.0
+84,Credit limit changed,53,0.0,8177043,100.0
+85,Problem with overdraft,46,0.0,8177089,100.0
+86,"Was approved for a loan, but didn't receive money",41,0.0,8177130,100.0
+87,Property was sold,16,0.0,8177146,100.0
+88,Lost or stolen refund,11,0.0,8177157,100.0
+89,,6,0.0,8177163,100.0
+90,Property was damaged or destroyed property,4,0.0,8177167,100.0
+91,Problem with credit report or credit score,1,0.0,8177168,100.0

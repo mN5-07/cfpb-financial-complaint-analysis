@@ -1,0 +1,53 @@
+product,response_outcome,number_of_complaints,response_percentage
+Checking or savings account,Closed with explanation,112242,81.92
+Checking or savings account,Closed with monetary relief,16836,12.29
+Checking or savings account,Closed with non-monetary relief,7836,5.72
+Checking or savings account,Untimely response,102,0.07
+Credit card,Closed with explanation,106337,64.07
+Credit card,Closed with non-monetary relief,38086,22.95
+Credit card,Closed with monetary relief,21452,12.93
+Credit card,Untimely response,91,0.05
+Credit card,In progress,1,0.0
+Credit reporting or other personal consumer reports,Closed with explanation,3761842,52.42
+Credit reporting or other personal consumer reports,Closed with non-monetary relief,3409248,47.51
+Credit reporting or other personal consumer reports,Untimely response,2990,0.04
+Credit reporting or other personal consumer reports,Closed with monetary relief,1715,0.02
+Credit reporting or other personal consumer reports,In progress,63,0.0
+Credit reporting or other personal consumer reports,Unknown / Missing,10,0.0
+Debt collection,Closed with explanation,317257,72.25
+Debt collection,Closed with non-monetary relief,117697,26.8
+Debt collection,Untimely response,3277,0.75
+Debt collection,Closed with monetary relief,832,0.19
+Debt collection,In progress,21,0.0
+Debt collection,Unknown / Missing,3,0.0
+Debt or credit management,Closed with explanation,5480,82.05
+Debt or credit management,Closed with non-monetary relief,698,10.45
+Debt or credit management,Untimely response,269,4.03
+Debt or credit management,Closed with monetary relief,231,3.46
+Debt or credit management,In progress,1,0.01
+"Money transfer, virtual currency, or money service",Closed with explanation,95701,94.41
+"Money transfer, virtual currency, or money service",Closed with monetary relief,3450,3.4
+"Money transfer, virtual currency, or money service",Closed with non-monetary relief,2056,2.03
+"Money transfer, virtual currency, or money service",Untimely response,161,0.16
+"Money transfer, virtual currency, or money service",In progress,2,0.0
+Mortgage,Closed with explanation,43772,94.88
+Mortgage,Closed with non-monetary relief,1267,2.75
+Mortgage,Closed with monetary relief,885,1.92
+Mortgage,Untimely response,211,0.46
+"Payday loan, title loan, personal loan, or advance loan",Closed with explanation,20187,91.04
+"Payday loan, title loan, personal loan, or advance loan",Closed with non-monetary relief,933,4.21
+"Payday loan, title loan, personal loan, or advance loan",Closed with monetary relief,768,3.46
+"Payday loan, title loan, personal loan, or advance loan",Untimely response,285,1.29
+Prepaid card,Closed with explanation,9401,73.3
+Prepaid card,Closed with monetary relief,2657,20.72
+Prepaid card,Closed with non-monetary relief,752,5.86
+Prepaid card,Untimely response,15,0.12
+Student loan,Closed with explanation,31826,88.6
+Student loan,Untimely response,3208,8.93
+Student loan,Closed with non-monetary relief,493,1.37
+Student loan,Closed with monetary relief,207,0.58
+Student loan,In progress,186,0.52
+Vehicle loan or lease,Closed with explanation,30908,90.56
+Vehicle loan or lease,Closed with non-monetary relief,2235,6.55
+Vehicle loan or lease,Closed with monetary relief,838,2.46
+Vehicle loan or lease,Untimely response,147,0.43
