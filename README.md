@@ -1,4 +1,3 @@
-
 # CFPB Financial Complaint Analysis
 
 An end-to-end financial services analytics project examining consumer complaint trends, emerging issues, and company response performance using publicly available CFPB data.
@@ -77,9 +76,7 @@ cfpb-financial-complaint-analysis/
 │   ├── complaint_dashboard.xlsx
 │   └── executive_summary.pdf
 ├── docs/
-│   ├── dashboard.png
-│   ├── data_dictionary.md
-│   └── methodology.md
+│   └── dashboard.png
 └── README.md
 ```
 
