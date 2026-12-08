@@ -10,13 +10,21 @@
 -- 1. CALCULATE VALIDATION METRICS
 -- ============================================================
 
+CREATE OR REPLACE TEMP TABLE validation_report AS
 WITH
 
--- V01–V03: Row Counts
+-- V01–V03: Row Counts and Analysis Period
 record_counts AS (
     SELECT
         (SELECT COUNT(*) FROM complaints_staging) AS staging_rows,
-        (SELECT COUNT(*) FROM complaints_clean) AS clean_rows
+        (SELECT COUNT(*) FROM complaints_clean) AS clean_rows,
+        (
+            SELECT COUNT(*)
+            FROM complaints_clean
+            WHERE date_received IS NULL
+               OR date_received < DATE '2024-01-01'
+               OR date_received >= DATE '2026-01-01'
+        ) AS outside_analysis_period
 ),
 
 
@@ -71,8 +79,8 @@ company_metrics AS (
             FROM complaints_staging s
             JOIN complaints_clean c
                 ON s.complaint_id = c.complaint_id
-            WHERE s.company IS DISTINCT FROM TRIM(c.company)
-        ) AS modified_names
+            WHERE TRIM(s.company) IS DISTINCT FROM c.company
+        ) AS incorrect_names
 ),
 
 
@@ -212,9 +220,11 @@ SELECT
 
 FROM (
 
-    -- V01: Staging row count
+    -- V01: Snapshot-specific record count.
+    -- Expected count is based on the original CFPB snapshot;
+    -- a subsequent download may have a different count.
     SELECT
-        'V01 - Staging row count' AS validation_test,
+        'V01 - Snapshot row count' AS validation_test,
         8177168::BIGINT AS expected,
         staging_rows::BIGINT AS actual
     FROM record_counts
@@ -224,17 +234,17 @@ FROM (
     -- V02: Clean row count
     SELECT
         'V02 - Clean row count',
-        8177168::BIGINT,
+        staging_rows::BIGINT,
         clean_rows::BIGINT
     FROM record_counts
 
     UNION ALL
 
-    -- V03: Row count difference
+    -- V03: Analysis period (replaces redundant row count difference)
     SELECT
-        'V03 - Row count difference',
+        'V03 - Records outside analysis period',
         0::BIGINT,
-        ABS(staging_rows - clean_rows)::BIGINT
+        outside_analysis_period::BIGINT
     FROM record_counts
 
     UNION ALL
@@ -242,9 +252,10 @@ FROM (
     -- V04: Distinct complaint IDs
     SELECT
         'V04 - Distinct complaint IDs',
-        8177168::BIGINT,
-        distinct_ids::BIGINT
-    FROM id_metrics
+        r.clean_rows::BIGINT,
+        i.distinct_ids::BIGINT
+    FROM id_metrics i
+    CROSS JOIN record_counts r
 
     UNION ALL
 
@@ -293,11 +304,11 @@ FROM (
 
     UNION ALL
 
-    -- V10: Modified company names
+    -- V10: Incorrect company name transformations
     SELECT
-        'V10 - Modified company names',
-        10::BIGINT,
-        modified_names::BIGINT
+        'V10 - Incorrect company name transformations',
+        0::BIGINT,
+        incorrect_names::BIGINT
     FROM company_metrics
 
     UNION ALL
@@ -367,3 +378,14 @@ FROM (
 
 ORDER BY validation_test;
 
+-- Display and export the same validation results.
+-- Run from the repository root; data/processed/ must exist.
+SELECT *
+FROM validation_report
+ORDER BY validation_test;
+
+COPY (
+    SELECT *
+    FROM validation_report
+    ORDER BY validation_test
+) TO 'data/processed/validation_results.csv' (FORMAT CSV, HEADER);
