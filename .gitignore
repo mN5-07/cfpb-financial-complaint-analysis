@@ -1,5 +1,16 @@
+# Raw data
 data/raw/*
+
+# Local database files
 *.duckdb
 *.duckdb.wal
+
+# Compressed archives
 *.zip
-~$*.xlsx
+
+# Automatically generated reports
+reports/generated/
+
+# Temporary Microsoft Office files
+~$*.xls*
+~$*.docx
