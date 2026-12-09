@@ -6,6 +6,22 @@ An end-to-end financial services analytics project examining consumer complaint 
 
 ![Consumer Complaint Monitor](docs/dashboard.png)
 
+## Exception Monitoring
+
+![Product-Level Exception Monitor](docs/exception_monitor.png)
+
+The exception monitor evaluates product-level response performance
+against configurable warning and critical thresholds, calculating
+percentage-point variances and classifying monitoring exceptions.
+
+## Reporting Control
+
+![Reporting Control and Automation](docs/report_control.png)
+
+The reporting control worksheet provides configurable monitoring
+thresholds, dynamic exception summaries, refresh and report generation
+timestamps, and controls for VBA-driven reporting automation.
+
 ## Business Objective
 
 Identify financial products and complaint issues contributing to increasing complaint volumes, evaluate response performance, and establish data-driven investigation priorities.
